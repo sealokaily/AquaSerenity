@@ -1,0 +1,83 @@
+/* Prevent all scrolling globally */
+html, body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  overflow: hidden;
+}
+
+/* Full-screen layout */
+.page {
+  height: 100vh;
+  width: 100vw;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden; /* THIS removes scrollbars */
+}
+
+.wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100%;
+}
+
+/* Floating login card */
+.card {
+  display: flex;
+  width: 450px;
+  max-width: 95%;
+  height: 560px;
+  background: rgba(255, 255, 255, 0.92);
+  border-radius: 25px;
+  overflow: hidden;
+  box-shadow: 0 25px 60px rgba(0, 0, 0, 0.2);
+  backdrop-filter: blur(12px);
+  transition: transform 0.3s ease-in-out;
+}
+
+/* Left side */
+.left {
+  flex: 1;
+  background-color: white;
+  display: flex;               /* ✅ use flexbox */
+  flex-direction: column;
+  justify-content: center;     /* ✅ vertically center */
+  align-items: center;         /* ✅ horizontally center */
+  padding: 30px 10px;
+  gap: 10px;
+}
+
+
+
+
+/* Login footer text */
+.orText {
+  font-size: 16px;
+  color: #aaa;
+  margin: 30px 0;
+  text-align: center;
+  background-color: white;
+}
+
+.signupText {
+  font-size: 15px;
+  color: #666;
+  text-align: center;
+  margin: 0 auto;
+  background-color: white;
+}
+
+.signupLink {
+  color: #4a6fc1;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.signupLink:hover {
+  text-decoration: underline;
+}
+
+
+

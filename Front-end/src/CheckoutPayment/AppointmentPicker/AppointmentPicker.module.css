@@ -1,0 +1,72 @@
+.card {
+  padding: 18px;
+  margin-bottom: 16px;
+}
+
+.title {
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: #333;
+  margin-bottom: 12px;
+}
+
+.row {
+  margin-bottom: 12px;
+}
+
+.label {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-weight: 600;
+  color: #444;
+}
+
+.input {
+  border: 2px solid #e6e6f2;
+  border-radius: 10px;
+  padding: 10px 12px;
+  font-size: 1rem;
+  outline: none;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.input:focus {
+  border-color: #5563a3;
+  box-shadow: 0 0 0 3px rgba(85,99,163,0.18);
+}
+
+.slotGrid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+}
+
+.slot {
+  border: 2px solid #e6e6f2;
+  background: #fff;
+  border-radius: 10px;
+  padding: 10px 8px;
+  cursor: pointer;
+  font-weight: 700;
+  color: #333;
+  transition: border-color 0.15s ease, background 0.15s ease, transform 0.05s ease;
+}
+
+.slot:hover { border-color: #5563a3; }
+.slot:active { transform: scale(0.99); }
+
+.selected {
+  border-color: #5563a3;
+  background: #eef0fa;
+  color: #5563a3;
+}
+
+.hint {
+  margin-top: 10px;
+  color: #5563a3; /* make it match your theme color */
+  font-size: 1.1rem; /* bigger than before */
+  font-weight: 700;  /* bold */
+  text-align: center; /* center it for balance */
+}
+

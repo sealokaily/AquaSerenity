@@ -1,0 +1,147 @@
+.cardContainer {
+  perspective: 1000px;
+  width: 300px;
+  height: 250px;
+  cursor: pointer;
+}
+
+.card {
+  width: 100%;
+  height: 100%;
+  position: relative;
+  transform-style: preserve-3d;
+  transition: transform 0.6s;
+  will-change: transform;
+  transform-origin: center center;
+}
+
+.flipped {
+  transform: rotateY(180deg);
+}
+
+.logo {
+  width: 150px;
+  margin-bottom: 12px;
+}
+
+.cardFront,
+.cardBack {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  backface-visibility: hidden;
+  border-radius: 16px;
+  box-shadow: 0 4px 10px #d16ba5;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background-color: rgb(253, 248, 241);
+  padding: 20px;
+}
+
+.cardFront .title {
+  font-size: 1.5rem;
+  color: #5563a3;
+}
+
+.cardBack {
+  transform: rotateY(180deg);
+  background-color: #fff8fb;
+  text-align: center;
+  position: absolute;
+}
+
+.serviceName {
+  font-size: 1.4rem;
+  color: #d16ba5;
+  margin-bottom: 10px;
+}
+
+.price {
+  font-size: 1.2rem;
+  font-weight: bold;
+  color: #5563a3;
+  margin-bottom: 8px;
+}
+
+.description {
+  font-size: 1rem;
+  color: #444;
+  padding: 0 10px;
+}
+
+/* Bottom-right booking button */
+.bookNowButton {
+  position: absolute;
+  bottom: 10px;
+  right: 10px;
+  background-color: #5563a3;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 8px 14px;
+  cursor: pointer;
+  font-size: 0.9rem;
+  transition: background-color 0.3s ease, transform 0.1s ease;
+}
+
+.bookNowButton:hover {
+  background-color: #44508a;
+}
+
+.bookNowButton:active {
+  transform: scale(0.98);
+}
+
+/* Bottom-left Add button */
+.addButton {
+  position: absolute;
+  bottom: 10px;
+  left: 10px;
+  background-color: white;
+  color: #5563a3;
+  border: 2px solid #5563a3;
+  border-radius: 8px;
+  padding: 8px 14px;
+  cursor: pointer;
+  font-size: 0.9rem;
+  transition: background-color 0.2s ease, color 0.2s ease, transform 0.1s ease;
+}
+
+.addButton:hover {
+  background-color: #eef0fa;
+}
+
+.addButton:active {
+  transform: scale(0.98);
+}
+
+.addButton:disabled,
+.added {
+  background-color: #e9e9ef;
+  color: #888;
+  border-color: #c7c7d1;
+  cursor: default;
+}
+
+/* price row with SAR icon */
+.priceRow {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 8px;
+  color: #5563a3;
+  font-weight: bold;
+  font-size: 1.2rem;
+}
+
+.sarIcon {
+  width: 22px;   /* tweak as you like */
+  height: 22px;
+  object-fit: contain;
+}
+
+.priceValue {
+  line-height: 1;
+}

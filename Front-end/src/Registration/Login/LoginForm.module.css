@@ -1,0 +1,127 @@
+.form {
+  width: 100%;
+  max-width: 360px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.formTitle {
+  font-size: 24px;
+  color: #4a4a8a;
+  font-weight: 600;
+  text-align: center;
+  margin-bottom: 60px;
+}
+
+.error {
+  margin-top: -60px;
+  margin-bottom: 30px;
+  font-size: 13px;
+  color: #d32f2f;
+  text-align: center;
+  background-color: white;
+}
+
+.inputGroup {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  width: 100%;
+}
+
+.inputGroup .input {
+  width: 100%;
+  display: flex;
+  width: 100%;
+  padding: 12px 14px;
+  font-size: 14px;
+  border-radius: 18px;
+  border: 1px solid #ccc;
+  background-color: #f9f9f9;
+  box-sizing: border-box;
+  position: relative;
+  margin-bottom: 13px;
+}
+
+.label {
+  font-size: 14px;
+  color: #4a4a8a;
+  font-weight: 540;
+  margin-bottom: 8px;
+}
+
+.inputWrapper {
+  position: relative;
+  width: 100%;
+}
+
+.input {
+  display: flex;
+  width: 100%;
+  padding: 14px 16px;
+  font-size: 14px;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+  background-color: #f9f9f9;
+  box-sizing: border-box;
+  position: relative;
+  margin-bottom: 13px;
+}
+
+.input:focus {
+  outline: none;
+  border-color: #4a6fc1;
+  background-color: #fff;
+}
+
+.toggleButton {
+  position: absolute;
+  right: 14px;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 13px;
+  background: none;
+  border: none;
+  color: #4a6fc1;
+  cursor: pointer;
+  margin-top: -6px;
+}
+
+.toggleButton:hover {
+  background-color: #e7e7e7;
+}
+.submitButton {
+  width: 100%;
+  padding: 14px;
+  background-color: #266db6;
+  color: #fff;
+  font-size: 15px;
+  border: none;
+  border-radius: 25px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  margin-top: 15px; 
+}
+
+.submitButton:hover {
+  background-color: #1f5891;
+}
+
+.forgotPassword {
+  text-align: center;
+  width: 100%;
+  margin-top: 5px;
+}
+
+.forgotLink {
+  color: #5667AA;
+  font-size: 14px;
+  text-decoration: none;
+}
+
+.forgotLink:hover {
+  text-decoration: underline;
+}

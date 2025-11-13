@@ -1,0 +1,23 @@
+.button {
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+  padding: 10px 20px;
+  cursor: pointer;
+}
+
+.primary {
+  background-color: #5563a3;
+  color: white;
+}
+
+.secondary {
+  background-color: white;
+  color: #5563a3;
+  border: 2px solid #5563a3;
+}
+
+.danger {
+  background-color: #d9534f;
+  color: white;
+}

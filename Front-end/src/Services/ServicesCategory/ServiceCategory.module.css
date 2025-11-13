@@ -1,0 +1,12 @@
+.CategoryContainer {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: flex-start;
+  padding: 20px 40px;
+  gap: 24px;
+  width: auto;
+  justify-content: space-between;
+  /* Remove flex-wrap to keep all in one row */
+  /* flex-wrap: nowrap; is default */
+}
